@@ -46,6 +46,53 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Common\Constants.cs" />
+    <Compile Include="Common\HashHelper.cs" />
+    <Compile Include="Common\MessageHelper.cs" />
+    <Compile Include="Common\Roles.cs" />
+    <Compile Include="Common\Session.cs" />
+    <Compile Include="Common\Validation.cs" />
+    <Compile Include="Controllers\AdminController.cs.cs" />
+    <Compile Include="Controllers\CourseController.cs" />
+    <Compile Include="Controllers\GradeController.cs" />
+    <Compile Include="Controllers\LoginController.cs" />
+    <Compile Include="Controllers\StudentController.cs" />
+    <Compile Include="Database\DatabaseHelper.cs" />
+    <Compile Include="Database\DbConnection.cs" />
+    <Compile Include="Database\DbInitializer.cs" />
+    <Compile Include="Models\Account.cs" />
+    <Compile Include="Models\Admin.cs" />
+    <Compile Include="Models\Course.cs" />
+    <Compile Include="Models\CourseSection.cs" />
+    <Compile Include="Models\Faculty.cs" />
+    <Compile Include="Models\GradeReport.cs" />
+    <Compile Include="Models\GradeReviewRequest.cs" />
+    <Compile Include="Models\Lecturer.cs" />
+    <Compile Include="Models\Major.cs" />
+    <Compile Include="Models\Semester.cs" />
+    <Compile Include="Models\Student.cs" />
+    <Compile Include="Repositories\AccountRepository.cs" />
+    <Compile Include="Repositories\CourseRepository.cs" />
+    <Compile Include="Repositories\CourseSectionRepository.cs" />
+    <Compile Include="Repositories\GradeRepository.cs" />
+    <Compile Include="Repositories\GradeReviewRepository.cs" />
+    <Compile Include="Repositories\LecturerRepository.cs" />
+    <Compile Include="Repositories\SemesterRepository.cs" />
+    <Compile Include="Repositories\StudentRepository.cs" />
+    <Compile Include="Services\CourseService.cs" />
+    <Compile Include="Services\GradeService.cs" />
+    <Compile Include="Services\LecturerService.cs" />
+    <Compile Include="Services\LoginService.cs" />
+    <Compile Include="Services\RegistrationService.cs" />
+    <Compile Include="Services\ReportService.cs" />
+    <Compile Include="Services\SemesterService.cs" />
+    <Compile Include="Services\StudentService.cs" />
+    <Compile Include="Views\FrmAdmin.cs" />
+    <Compile Include="Views\FrmCourse.cs" />
+    <Compile Include="Views\FrmCourseSection.cs" />
+    <Compile Include="Views\FrmGrade.cs" />
+    <Compile Include="Views\FrmGradeReview.cs" />
+    <Compile Include="Views\FrmLecturer.cs" />
     <Compile Include="Views\FrmLogin.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -54,6 +101,10 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\FrmMain.cs" />
+    <Compile Include="Views\FrmReport.cs" />
+    <Compile Include="Views\FrmSemester.cs" />
+    <Compile Include="Views\FrmStudent.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -77,13 +128,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Common\" />
-    <Folder Include="Controllers\" />
-    <Folder Include="Database\" />
-    <Folder Include="Models\" />
-    <Folder Include="Repositories\" />
     <Folder Include="Resources\" />
-    <Folder Include="Services\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
