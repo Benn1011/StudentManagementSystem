@@ -34,6 +34,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -49,10 +50,11 @@
     <Compile Include="Common\Constants.cs" />
     <Compile Include="Common\HashHelper.cs" />
     <Compile Include="Common\MessageHelper.cs" />
+    <Compile Include="Common\OperationResult.cs" />
     <Compile Include="Common\Roles.cs" />
     <Compile Include="Common\Session.cs" />
     <Compile Include="Common\Validation.cs" />
-    <Compile Include="Controllers\AdminController.cs.cs" />
+    <Compile Include="Controllers\AdminController.cs" />
     <Compile Include="Controllers\CourseController.cs" />
     <Compile Include="Controllers\GradeController.cs" />
     <Compile Include="Controllers\LoginController.cs" />
@@ -74,21 +76,27 @@
     <Compile Include="Repositories\AccountRepository.cs" />
     <Compile Include="Repositories\CourseRepository.cs" />
     <Compile Include="Repositories\CourseSectionRepository.cs" />
+    <Compile Include="Repositories\FacultyRepository.cs" />
     <Compile Include="Repositories\GradeRepository.cs" />
     <Compile Include="Repositories\GradeReviewRepository.cs" />
     <Compile Include="Repositories\LecturerRepository.cs" />
+    <Compile Include="Repositories\MajorRepository.cs" />
     <Compile Include="Repositories\SemesterRepository.cs" />
     <Compile Include="Repositories\StudentRepository.cs" />
     <Compile Include="Services\CourseService.cs" />
     <Compile Include="Services\GradeService.cs" />
     <Compile Include="Services\LecturerService.cs" />
     <Compile Include="Services\LoginService.cs" />
-    <Compile Include="Services\RegistrationService.cs" />
     <Compile Include="Services\ReportService.cs" />
     <Compile Include="Services\SemesterService.cs" />
     <Compile Include="Services\StudentService.cs" />
     <Compile Include="Views\FrmAdmin.cs" />
-    <Compile Include="Views\FrmCourse.cs" />
+    <Compile Include="Views\FrmCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\FrmCourse.Designer.cs">
+      <DependentUpon>FrmCourse.cs</DependentUpon>
+    </Compile>
     <Compile Include="Views\FrmCourseSection.cs" />
     <Compile Include="Views\FrmGrade.cs" />
     <Compile Include="Views\FrmGradeReview.cs" />

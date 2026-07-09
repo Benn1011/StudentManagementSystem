@@ -1,12 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 namespace StudentManagementSystem.Models
 {
-    internal class Faculty
+    public class Faculty
     {
+        public string FacultyID { get; set; }
+        public string FacultyName { get; set; }
+        public string Phone { get; set; }
+
+        public Faculty() { }
+
+        public Faculty(string facultyId, string facultyName, string phone)
+        {
+            FacultyID = facultyId;
+            FacultyName = facultyName;
+            Phone = phone;
+        }
+
+        public override string ToString()
+        {
+            return FacultyName;
+        }
     }
 }
